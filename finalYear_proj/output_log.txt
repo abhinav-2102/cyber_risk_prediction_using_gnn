@@ -1,0 +1,49 @@
+﻿python : Traceback (most 
+recent call last):
+At line:1 char:1
++ python run_pipeline.py 
+2>&1 | Out-File -FilePath 
+output_log.txt -Enco ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~
+    + CategoryInfo        
+  :     NotSpecified: 
+(Traceback     (most 
+recent call last):    
+:String) [], RemoteExcept 
+   ion
+    + 
+FullyQualifiedErrorId :   
+  NativeCommandError
+ 
+  File "C:\Users\ABHINAV S
+HARMA\Downloads\finalYear_
+proj-20260313T202832Z-3-00
+1\finalYear_proj\run_pipel
+ine.py", line 167, in 
+<module>
+    run_pipeline()
+  File "C:\Users\ABHINAV S
+HARMA\Downloads\finalYear_
+proj-20260313T202832Z-3-00
+1\finalYear_proj\run_pipel
+ine.py", line 48, in 
+run_pipeline
+    print("\n" + "\u2588" 
+* 65)
+  File "C:\Users\ABHINAV S
+HARMA\AppData\Local\Progra
+ms\Python\Python312\Lib\en
+codings\cp1252.py", line 
+19, in encode
+    return codecs.charmap_
+encode(input,self.errors,e
+ncoding_table)[0]
+           ^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^
+UnicodeEncodeError: 
+'charmap' codec can't 
+encode characters in 
+position 2-66: character 
+maps to <undefined>

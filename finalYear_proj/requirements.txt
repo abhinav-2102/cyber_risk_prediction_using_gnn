@@ -1,0 +1,35 @@
+# UNSW-NB15 GNN Cyber Risk Pipeline v2.0
+# ─────────────────────────────────────────────────────
+# Core
+torch>=2.0.0
+torch-geometric>=2.4.0
+scikit-learn>=1.3.0
+pandas>=2.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+
+# Module A — Imbalance
+imbalanced-learn>=0.11.0
+
+# Module D — Explainability
+shap>=0.44.0
+lime>=0.2.0.1
+
+# ─────────────────────────────────────────────────────
+# INSTALL STEPS:
+#
+# 1. Install PyTorch (pick your CUDA version):
+#    https://pytorch.org/get-started/locally/
+#
+# 2. Install PyTorch Geometric:
+#    pip install torch_geometric
+#
+# 3. Install all other deps:
+#    pip install -r requirements.txt
+#
+# 4. Get UNSW-NB15 from Kaggle:
+#    https://www.kaggle.com/datasets/mrwellsdavid/unsw-nb15
+#    Drop these two files next to run_pipeline.py:
+#      UNSW_NB15_training-set.csv
+#      UNSW_NB15_testing-set.csv
+# ─────────────────────────────────────────────────────
